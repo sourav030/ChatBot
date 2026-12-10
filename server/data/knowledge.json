@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "How many paid leaves are employees entitled to per year?",
+    "category": "Leave Policy",
+    "answer": "Employees are entitled to 18 paid leaves per calendar year."
+  },
+  {
+    "id": 2,
+    "question": "What is the company's work-from-home policy?",
+    "category": "Work From Home Policy",
+    "answer": "Employees can work from home up to two days per week with prior approval from their reporting manager."
+  },
+  {
+    "id": 3,
+    "question": "What are the official working hours?",
+    "category": "Attendance Policy",
+    "answer": "Official working hours are from 9:00 AM to 6:00 PM, Monday through Friday, including a one-hour lunch break."
+  },
+  {
+    "id": 4,
+    "question": "How many sick leaves are allowed per year?",
+    "category": "Leave Policy",
+    "answer": "Employees are entitled to 12 sick leaves per calendar year. A medical certificate is required for more than three consecutive sick leaves."
+  },
+  {
+    "id": 5,
+    "question": "How can employees apply for leave?",
+    "category": "Leave Policy",
+    "answer": "Employees must submit leave requests through the HR portal at least three working days in advance, except in emergencies."
+  },
+  {
+    "id": 6,
+    "question": "When is the monthly salary credited?",
+    "category": "Payroll Policy",
+    "answer": "Monthly salaries are credited to employees' registered bank accounts on the last working day of every month."
+  },
+  {
+    "id": 7,
+    "question": "How can employees download their salary slips?",
+    "category": "Payroll Policy",
+    "answer": "Employees can download their monthly salary slips from the Payroll section of the HR portal."
+  },
+  {
+    "id": 8,
+    "question": "What is the notice period for resignation?",
+    "category": "Resignation Policy",
+    "answer": "Permanent employees must serve a 60-day notice period after submitting their resignation."
+  },
+  {
+    "id": 9,
+    "question": "How long is the probation period?",
+    "category": "Employment Policy",
+    "answer": "New employees are required to complete a probation period of six months before confirmation of employment."
+  },
+  {
+    "id": 10,
+    "question": "Does the company provide health insurance?",
+    "category": "Employee Benefits",
+    "answer": "The company provides group health insurance coverage of INR 5 lakh for employees, their spouses, and up to two dependent children."
+  },
+  {
+    "id": 11,
+    "question": "What is the company's dress code?",
+    "category": "Workplace Policy",
+    "answer": "Employees are expected to wear business casual attire from Monday to Thursday. Casual clothing is permitted on Fridays."
+  },
+  {
+    "id": 12,
+    "question": "How can employees report workplace harassment?",
+    "category": "Workplace Safety",
+    "answer": "Employees can report workplace harassment confidentially to the HR department or the designated Internal Committee."
+  },
+  {
+    "id": 13,
+    "question": "When are employee performance reviews conducted?",
+    "category": "Performance Management",
+    "answer": "Employee performance reviews are conducted twice a year, in June and December."
+  },
+  {
+    "id": 14,
+    "question": "When are annual salary increments provided?",
+    "category": "Compensation Policy",
+    "answer": "Annual salary increments are generally processed in April based on employee performance, eligibility, and company performance."
+  },
+  {
+    "id": 15,
+    "question": "Does the company provide maternity leave?",
+    "category": "Parental Leave Policy",
+    "answer": "Eligible employees are provided maternity leave in accordance with applicable maternity benefit laws and company policy."
+  },
+  {
+    "id": 16,
+    "question": "How many paternity leaves are available?",
+    "category": "Parental Leave Policy",
+    "answer": "Eligible employees are entitled to 10 working days of paid paternity leave following the birth or adoption of a child."
+  },
+  {
+    "id": 17,
+    "question": "Can unused paid leaves be carried forward?",
+    "category": "Leave Policy",
+    "answer": "Employees can carry forward a maximum of 10 unused paid leaves to the next calendar year."
+  },
+  {
+    "id": 18,
+    "question": "Does the company reimburse travel expenses?",
+    "category": "Reimbursement Policy",
+    "answer": "Approved business travel expenses, including transportation, accommodation, and meals, are reimbursed upon submission of valid receipts."
+  },
+  {
+    "id": 19,
+    "question": "How can employees request a company laptop?",
+    "category": "IT Policy",
+    "answer": "Employees can request a company laptop or other equipment by raising a ticket through the IT support portal."
+  },
+  {
+    "id": 20,
+    "question": "What should employees do if they forget their company password?",
+    "category": "IT Policy",
+    "answer": "Employees should reset their password through the self-service password reset portal or contact the IT support team."
+  },
+  {
+    "id": 21,
+    "question": "Does the company provide training opportunities?",
+    "category": "Learning and Development",
+    "answer": "Employees receive an annual learning budget of INR 15000 for approved professional courses, certifications, and workshops."
+  },
+  {
+    "id": 22,
+    "question": "Are employees allowed to work overtime?",
+    "category": "Attendance Policy",
+    "answer": "Overtime requires prior approval from the reporting manager. Eligible employees receive compensation according to applicable laws and company policy."
+  },
+  {
+    "id": 23,
+    "question": "What is the employee referral bonus?",
+    "category": "Recruitment Policy",
+    "answer": "Employees receive a referral bonus of INR 10000 after the referred candidate successfully completes three months of employment."
+  },
+  {
+    "id": 24,
+    "question": "How can employees update their personal information?",
+    "category": "HR Administration",
+    "answer": "Employees can update their address, phone number, emergency contacts, and bank details through the Profile section of the HR portal."
+  },
+  {
+    "id": 25,
+    "question": "When is the full and final settlement processed?",
+    "category": "Resignation Policy",
+    "answer": "Full and final settlement is normally processed within 30 days of the employee's last working day, subject to clearance requirements and applicable legal deadlines."
+  }
+]
